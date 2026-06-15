@@ -1,16 +1,28 @@
 # GoLux Japan — Landing Page
 
-A conversion-focused landing page (LP) for **GoLux Japan**, an inbound (訪日)
-tourism and private tour-guide business. The goal of this page is **customer
-acquisition**: turn visitors into trip inquiries and bookings.
+A conversion-focused landing page (LP) for **GoLux Japan**, a full-service
+**inbound land operator (DMC)** in Japan — arranging guides, interpreters,
+private transport, hotels and signature experiences nationwide. The goal of
+this page is **lead generation**: turn visitors into inquiries and quote
+requests.
 
 It's a single static page — no build step, no dependencies — so it can be
 hosted anywhere (GitHub Pages, Netlify, Vercel, Cloudflare Pages, or any web
 host) in minutes.
 
-Design and trust-signal structure are modeled on
-[GuideMe Japan](https://www.guidemejapan.com/ja/) (cities / guides / rating /
-travelers stat bar, premium styling, clear CTAs), adapted to GoLux.
+Layout and trust-signal structure are modeled on
+[GuideMe Japan](https://www.guidemejapan.com/ja/) (stat bar, premium styling,
+clear CTAs), adapted to GoLux's land-operator positioning.
+
+## Real facts reflected in the copy
+
+- Mission: **「日本という舞台で、心に残る物語を」** (Unforgettable stories, on the stage of Japan)
+- Business: **land operator** — ground handling of guides, vehicles, hotels, etc.
+- Coverage: **nationwide** across Japan
+- Network: **1,700 registered guides** nationwide
+- Track record: **pavilion interpreter arrangements for Expo 2025 Osaka**
+- Flagship experience: **sushi-making class with a Michelin-starred chef** (from GetYourGuide)
+- Contact: **japan@goluxjapan.com**
 
 ## Structure
 
@@ -34,21 +46,23 @@ the header toggles to Japanese. No build step — translation happens client-sid
 To add or change Japanese copy, edit the `I18N.ja` object in `assets/js/i18n.js`
 — keys match the `data-i18n="…"` attributes in the HTML.
 
-> **Note on stats & reviews:** the numbers in the stats bar (5 cities, 50+
-> guides, 4.9★, 1,200+ travelers) and the guest reviews are **placeholders** —
-> replace them with GoLux's real figures before going live. Do not claim
-> third-party awards GoLux hasn't actually received.
+> **Still to replace before going live:** the **guest reviews** are
+> placeholders (GoLux's live site couldn't be auto-fetched). Swap in real
+> testimonials, and add a rating / volume figure to the stats bar if you have
+> one. The stats shown (1,700 guides, nationwide, Expo 2025, one-stop) are
+> based on facts you provided.
 
-## Page sections (designed for conversion)
+## Page sections (designed for lead generation)
 
-1. **Hero** — clear value proposition + primary call-to-action
-2. **Trust bar** — licensed guides, free cancellation, no hidden fees
-3. **Signature tours** — 3 customizable starter packages with prices
-4. **Why GoLux** — key benefits (English guides, private, comfort, support)
-5. **How it works** — simple 3-step process to reduce friction
-6. **Reviews** — social proof from past guests
-7. **FAQ** — answers the top objections (price, customization, language…)
-8. **Lead form** — the main conversion point, plus a sticky mobile CTA
+1. **Hero** — mission-led value proposition + primary call-to-action
+2. **Stats bar** — 1,700 guides · nationwide · Expo 2025 · one-stop
+3. **Trust bar** — nationwide network, single contact, EN/JA, customizable
+4. **Services** — Land operation · Guides & interpreters · Signature experiences
+5. **Why GoLux** — guide network, one-stop handling, proven track record, bespoke
+6. **How it works** — simple 3-step process to reduce friction
+7. **Reviews** — social proof (placeholder testimonials)
+8. **FAQ** — answers the top questions (what a land operator does, coverage, MICE…)
+9. **Lead form** — the main conversion point, plus a sticky mobile CTA
 
 ## View it locally
 
@@ -79,16 +93,17 @@ to a smooth in-page submit with a success message.
 
 ## Customize
 
-- **Copy / prices / tours:** edit the text directly in `index.html`.
+- **English copy:** edit the text directly in `index.html`.
+- **Japanese copy:** edit the `I18N.ja` object in `assets/js/i18n.js`.
 - **Colors / fonts:** edit the CSS variables at the top of `assets/css/styles.css`.
-- **Photos:** the tour cards and hero currently use lightweight CSS gradients as
-  placeholders. Replace them with real photos for a big conversion boost — set a
-  `background-image` on `.hero` and the `.card-media-*` classes.
+- **Photos:** the service cards and hero currently use lightweight CSS gradients
+  as placeholders. Replace them with real photos for a big conversion boost — set
+  a `background-image` on `.hero` and the `.card-media-*` classes.
 
 ## Suggested next steps to grow sales
 
-- Add real, high-quality tour photography (single biggest visual lift).
+- Add real photography (guides at work, vehicles, the Michelin sushi experience).
+- Replace placeholder reviews with real testimonials from GoLux's site/GetYourGuide.
 - Set up the Formspree (or similar) endpoint so inquiries are captured.
 - Add Google Analytics / Tag Manager to measure traffic and conversions.
-- Add a Japanese-language version for domestic/agency traffic.
-- Publish SEO content (city guides, "best of" articles) to drive organic traffic.
+- Publish SEO content (destination & experience pages) to drive organic traffic.
