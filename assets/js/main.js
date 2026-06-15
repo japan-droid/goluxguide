@@ -70,7 +70,9 @@ if (form) {
         form.classList.add("success");
         if (note) {
           note.innerHTML =
-            "✅ Thank you! Your request is on its way — we'll reply within 24 hours.";
+            document.documentElement.lang === "ja"
+              ? "✅ ありがとうございます！リクエストを送信しました — 24時間以内にご返信します。"
+              : "✅ Thank you! Your request is on its way — we'll reply within 24 hours.";
         }
       } else {
         throw new Error("Request failed");
@@ -78,7 +80,9 @@ if (form) {
     } catch (err) {
       if (note) {
         note.innerHTML =
-          'Something went wrong. Please email us directly at <a href="mailto:japan@goluxjapan.com">japan@goluxjapan.com</a>.';
+          document.documentElement.lang === "ja"
+            ? '送信に失敗しました。お手数ですが <a href="mailto:japan@goluxjapan.com">japan@goluxjapan.com</a> まで直接ご連絡ください。'
+            : 'Something went wrong. Please email us directly at <a href="mailto:japan@goluxjapan.com">japan@goluxjapan.com</a>.';
       }
     } finally {
       if (submitBtn) {

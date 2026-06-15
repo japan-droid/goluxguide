@@ -3,19 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GoLux Japan | Private Luxury Tours & Expert Local Guides</title>
-  <meta name="description" content="Discover Japan with GoLux — bespoke private tours and expert English-speaking local guides. Skip the tourist traps, travel in comfort, and experience authentic Japan. Book your custom itinerary today." />
+  <title data-i18n="meta.title">GoLux Japan | Private Luxury Tours & Expert Local Guides</title>
+  <meta name="description" data-i18n-attr="content" data-i18n="meta.desc" content="Discover Japan with GoLux — bespoke private tours and expert English-speaking local guides across Japan. Travel deeper, in comfort. Book your custom itinerary today." />
   <meta name="theme-color" content="#0f1115" />
 
   <!-- Open Graph / social sharing -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="GoLux Japan | Private Luxury Tours & Expert Local Guides" />
-  <meta property="og:description" content="Bespoke private tours and expert English-speaking guides across Japan. Travel deeper, in comfort." />
-  <meta property="og:locale" content="en_US" />
+  <meta property="og:description" content="Bespoke private tours and expert guides across Japan. Connecting you with the real Japan." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
 
   <!-- Structured data for SEO -->
@@ -41,12 +40,16 @@
         <span class="brand-sub">JAPAN</span>
       </a>
       <nav class="nav" id="nav">
-        <a href="#tours">Tours</a>
-        <a href="#why">Why GoLux</a>
-        <a href="#how">How it works</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact" class="btn btn-primary nav-cta">Plan my trip</a>
+        <a href="#tours" data-i18n="nav.tours">Tours</a>
+        <a href="#why" data-i18n="nav.why">Why GoLux</a>
+        <a href="#how" data-i18n="nav.how">How it works</a>
+        <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" class="btn btn-primary nav-cta" data-i18n="nav.cta">Plan my trip</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="ja">日本語</button>
+        </div>
       </nav>
       <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
         <span></span><span></span><span></span>
@@ -57,34 +60,38 @@
   <main>
     <!-- ===== Hero ===== -->
     <section class="hero">
-      <div class="hero-overlay"></div>
       <div class="container hero-inner">
-        <p class="eyebrow">PRIVATE TOURS · EXPERT LOCAL GUIDES</p>
-        <h1>Experience the real Japan,<br />without the guesswork.</h1>
-        <p class="hero-lead">
-          GoLux crafts fully private, custom itineraries led by English-speaking local
-          guides. Skip the crowds and the confusion — travel deeper, in comfort, with
-          everything handled for you.
+        <p class="eyebrow" data-i18n="hero.eyebrow">PRIVATE TOURS · EXPERT LOCAL GUIDES</p>
+        <h1 data-i18n="hero.h1">Connecting you with the real Japan.</h1>
+        <p class="hero-lead" data-i18n="hero.lead">
+          GoLux crafts fully private, custom itineraries led by expert English-speaking
+          local guides. Skip the crowds and the confusion — travel deeper, in comfort,
+          with everything handled for you.
         </p>
         <div class="hero-cta">
-          <a href="#contact" class="btn btn-primary btn-lg">Plan my custom trip</a>
-          <a href="#tours" class="btn btn-ghost btn-lg">Browse signature tours</a>
+          <a href="#contact" class="btn btn-primary btn-lg" data-i18n="hero.cta1">Plan my custom trip</a>
+          <a href="#tours" class="btn btn-ghost btn-lg" data-i18n="hero.cta2">Browse signature tours</a>
         </div>
-        <ul class="hero-trust">
-          <li><strong>4.9★</strong> average guest rating</li>
-          <li><strong>1,200+</strong> travelers guided</li>
-          <li><strong>100%</strong> private tours</li>
-        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Stats bar (GuideMe-style trust signals) ===== -->
+    <section class="stats">
+      <div class="container stats-inner">
+        <div class="stat"><strong>5</strong><span data-i18n="stats.cities">cities across Japan</span></div>
+        <div class="stat"><strong>50+</strong><span data-i18n="stats.guides">expert local guides</span></div>
+        <div class="stat"><strong>4.9★</strong><span data-i18n="stats.rating">average guest rating</span></div>
+        <div class="stat"><strong>1,200+</strong><span data-i18n="stats.travelers">travelers guided</span></div>
       </div>
     </section>
 
     <!-- ===== Trust bar ===== -->
     <section class="trustbar">
       <div class="container trustbar-inner">
-        <span>★ Licensed local guides</span>
-        <span>★ Free cancellation up to 7 days</span>
-        <span>★ English &amp; Japanese support</span>
-        <span>★ No hidden fees</span>
+        <span data-i18n="trust.1">★ Licensed local guides</span>
+        <span data-i18n="trust.2">★ Free cancellation up to 7 days</span>
+        <span data-i18n="trust.3">★ English &amp; Japanese support</span>
+        <span data-i18n="trust.4">★ No hidden fees</span>
       </div>
     </section>
 
@@ -92,47 +99,47 @@
     <section class="section" id="tours">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow eyebrow-dark">SIGNATURE EXPERIENCES</p>
-          <h2>Curated tours, fully customizable</h2>
-          <p class="section-sub">Every itinerary is private and tailored to you. These are popular starting points.</p>
+          <p class="eyebrow eyebrow-dark" data-i18n="tours.eyebrow">SIGNATURE EXPERIENCES</p>
+          <h2 data-i18n="tours.h2">Curated tours, fully customizable</h2>
+          <p class="section-sub" data-i18n="tours.sub">Every itinerary is private and tailored to you. These are popular starting points.</p>
         </header>
 
         <div class="cards">
           <article class="card">
             <div class="card-media card-media-tokyo" role="img" aria-label="Tokyo skyline"></div>
             <div class="card-body">
-              <h3>Tokyo Highlights &amp; Hidden Gems</h3>
-              <p>From Senso-ji and Shibuya to backstreet izakaya only locals know. A full day, your pace.</p>
-              <div class="card-meta"><span>1 day</span><span>From $390 / group</span></div>
-              <a href="#contact" class="btn btn-outline btn-block">Request this tour</a>
+              <h3 data-i18n="tour1.title">Tokyo Highlights &amp; Hidden Gems</h3>
+              <p data-i18n="tour1.desc">From Senso-ji and Shibuya to backstreet izakaya only locals know. A full day, your pace.</p>
+              <div class="card-meta"><span data-i18n="tour1.dur">1 day</span><span data-i18n="tour1.price">From $390 / group</span></div>
+              <a href="#contact" class="btn btn-outline btn-block" data-i18n="tours.cta">Request this tour</a>
             </div>
           </article>
 
           <article class="card card-featured">
             <div class="card-media card-media-kyoto" role="img" aria-label="Kyoto temple"></div>
             <div class="card-body">
-              <span class="badge">Most popular</span>
-              <h3>Kyoto &amp; Nara Cultural Journey</h3>
-              <p>Temples, tea, and timeless streets — with a guide who brings the history to life.</p>
-              <div class="card-meta"><span>1–2 days</span><span>From $420 / group</span></div>
-              <a href="#contact" class="btn btn-primary btn-block">Request this tour</a>
+              <span class="badge" data-i18n="tours.badge">Most popular</span>
+              <h3 data-i18n="tour2.title">Kyoto &amp; Nara Cultural Journey</h3>
+              <p data-i18n="tour2.desc">Temples, tea, and timeless streets — with a guide who brings the history to life.</p>
+              <div class="card-meta"><span data-i18n="tour2.dur">1–2 days</span><span data-i18n="tour2.price">From $420 / group</span></div>
+              <a href="#contact" class="btn btn-primary btn-block" data-i18n="tours.cta">Request this tour</a>
             </div>
           </article>
 
           <article class="card">
             <div class="card-media card-media-fuji" role="img" aria-label="Mount Fuji"></div>
             <div class="card-body">
-              <h3>Mt. Fuji &amp; Hakone Escape</h3>
-              <p>Lakeside views, hot springs, and Fuji up close. Private vehicle, door to door.</p>
-              <div class="card-meta"><span>1 day</span><span>From $560 / group</span></div>
-              <a href="#contact" class="btn btn-outline btn-block">Request this tour</a>
+              <h3 data-i18n="tour3.title">Mt. Fuji &amp; Hakone Escape</h3>
+              <p data-i18n="tour3.desc">Lakeside views, hot springs, and Fuji up close. Private vehicle, door to door.</p>
+              <div class="card-meta"><span data-i18n="tour3.dur">1 day</span><span data-i18n="tour3.price">From $560 / group</span></div>
+              <a href="#contact" class="btn btn-outline btn-block" data-i18n="tours.cta">Request this tour</a>
             </div>
           </article>
         </div>
 
         <p class="tours-note">
-          Looking for something else — multi-city, food-focused, family-friendly, or fully bespoke?
-          <a href="#contact">Tell us what you have in mind →</a>
+          <span data-i18n="tours.note_text">Looking for something else — multi-city, food-focused, family-friendly, or fully bespoke?</span>
+          <a href="#contact" data-i18n="tours.note_link">Tell us what you have in mind →</a>
         </p>
       </div>
     </section>
@@ -141,29 +148,29 @@
     <section class="section section-alt" id="why">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow eyebrow-dark">WHY TRAVELERS CHOOSE GOLUX</p>
-          <h2>Premium travel, zero stress</h2>
+          <p class="eyebrow eyebrow-dark" data-i18n="why.eyebrow">WHY TRAVELERS CHOOSE GOLUX</p>
+          <h2 data-i18n="why.h2">Premium travel, zero stress</h2>
         </header>
         <div class="features">
           <div class="feature">
             <div class="feature-icon">🗣️</div>
-            <h3>Fluent English guides</h3>
-            <p>Knowledgeable, licensed locals who make navigation, ordering, and culture effortless.</p>
+            <h3 data-i18n="feature1.title">Fluent English guides</h3>
+            <p data-i18n="feature1.desc">Knowledgeable, licensed locals who make navigation, ordering, and culture effortless.</p>
           </div>
           <div class="feature">
             <div class="feature-icon">✨</div>
-            <h3>Truly private</h3>
-            <p>Never a big bus group. Just you and your party, on an itinerary built around your interests.</p>
+            <h3 data-i18n="feature2.title">Truly private</h3>
+            <p data-i18n="feature2.desc">Never a big bus group. Just you and your party, on an itinerary built around your interests.</p>
           </div>
           <div class="feature">
             <div class="feature-icon">🚐</div>
-            <h3>Door-to-door comfort</h3>
-            <p>Private transport, tickets, and reservations all arranged. You just show up and enjoy.</p>
+            <h3 data-i18n="feature3.title">Door-to-door comfort</h3>
+            <p data-i18n="feature3.desc">Private transport, tickets, and reservations all arranged. You just show up and enjoy.</p>
           </div>
           <div class="feature">
             <div class="feature-icon">💬</div>
-            <h3>Real human support</h3>
-            <p>Reach us before and during your trip. We answer fast and fix things on the ground.</p>
+            <h3 data-i18n="feature4.title">Real human support</h3>
+            <p data-i18n="feature4.desc">Reach us before and during your trip. We answer fast and fix things on the ground.</p>
           </div>
         </div>
       </div>
@@ -173,28 +180,28 @@
     <section class="section" id="how">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow eyebrow-dark">HOW IT WORKS</p>
-          <h2>From idea to itinerary in 3 steps</h2>
+          <p class="eyebrow eyebrow-dark" data-i18n="how.eyebrow">HOW IT WORKS</p>
+          <h2 data-i18n="how.h2">From idea to itinerary in 3 steps</h2>
         </header>
         <ol class="steps">
           <li>
             <span class="step-num">1</span>
-            <h3>Tell us your dream trip</h3>
-            <p>Share your dates, interests, and group size. It takes two minutes.</p>
+            <h3 data-i18n="step1.title">Tell us your dream trip</h3>
+            <p data-i18n="step1.desc">Share your dates, interests, and group size. It takes two minutes.</p>
           </li>
           <li>
             <span class="step-num">2</span>
-            <h3>Get a custom plan &amp; quote</h3>
-            <p>We design a private itinerary and send a clear, all-in price — no hidden fees.</p>
+            <h3 data-i18n="step2.title">Get a custom plan &amp; quote</h3>
+            <p data-i18n="step2.desc">We design a private itinerary and send a clear, all-in price — no hidden fees.</p>
           </li>
           <li>
             <span class="step-num">3</span>
-            <h3>Travel with confidence</h3>
-            <p>Your guide handles the details. You relax and experience the real Japan.</p>
+            <h3 data-i18n="step3.title">Travel with confidence</h3>
+            <p data-i18n="step3.desc">Your guide handles the details. You relax and experience the real Japan.</p>
           </li>
         </ol>
         <div class="center">
-          <a href="#contact" class="btn btn-primary btn-lg">Start planning — it's free</a>
+          <a href="#contact" class="btn btn-primary btn-lg" data-i18n="how.cta">Start planning — it's free</a>
         </div>
       </div>
     </section>
@@ -203,24 +210,24 @@
     <section class="section section-alt" id="reviews">
       <div class="container">
         <header class="section-head">
-          <p class="eyebrow eyebrow-dark">WHAT OUR GUESTS SAY</p>
-          <h2>Loved by travelers from around the world</h2>
+          <p class="eyebrow eyebrow-dark" data-i18n="reviews.eyebrow">WHAT OUR GUESTS SAY</p>
+          <h2 data-i18n="reviews.h2">Loved by travelers from around the world</h2>
         </header>
         <div class="reviews">
           <blockquote class="review">
             <div class="stars">★★★★★</div>
-            <p>“Our guide knew exactly where to take us and what to skip. Best day of our entire Japan trip — felt like traveling with a local friend.”</p>
-            <footer>— Sarah M., Australia</footer>
+            <p data-i18n="review1.text">“Our guide knew exactly where to take us and what to skip. Best day of our entire Japan trip — felt like traveling with a local friend.”</p>
+            <footer data-i18n="review1.author">— Sarah M., Australia</footer>
           </blockquote>
           <blockquote class="review">
             <div class="stars">★★★★★</div>
-            <p>“Completely stress-free. Everything was arranged in advance and the private car made traveling with kids so easy. Worth every yen.”</p>
-            <footer>— David &amp; Lena, Germany</footer>
+            <p data-i18n="review2.text">“Completely stress-free. Everything was arranged in advance and the private car made traveling with kids so easy. Worth every yen.”</p>
+            <footer data-i18n="review2.author">— David &amp; Lena, Germany</footer>
           </blockquote>
           <blockquote class="review">
             <div class="stars">★★★★★</div>
-            <p>“They built a custom Kyoto food tour just for us. We ate at places we never would have found on our own. Unforgettable.”</p>
-            <footer>— James T., USA</footer>
+            <p data-i18n="review3.text">“They built a custom Kyoto food tour just for us. We ate at places we never would have found on our own. Unforgettable.”</p>
+            <footer data-i18n="review3.author">— James T., USA</footer>
           </blockquote>
         </div>
       </div>
@@ -230,29 +237,29 @@
     <section class="section" id="faq">
       <div class="container container-narrow">
         <header class="section-head">
-          <p class="eyebrow eyebrow-dark">QUESTIONS &amp; ANSWERS</p>
-          <h2>Frequently asked questions</h2>
+          <p class="eyebrow eyebrow-dark" data-i18n="faq.eyebrow">QUESTIONS &amp; ANSWERS</p>
+          <h2 data-i18n="faq.h2">Frequently asked questions</h2>
         </header>
         <div class="faq">
           <details>
-            <summary>How much does a private tour cost?</summary>
-            <p>Prices start around $390 per group for a full day, depending on the destinations, group size, and transport. You'll always get a clear, all-in quote before you commit.</p>
+            <summary data-i18n="faq1.q">How much does a private tour cost?</summary>
+            <p data-i18n="faq1.a">Prices start around $390 per group for a full day, depending on the destinations, group size, and transport. You'll always get a clear, all-in quote before you commit.</p>
           </details>
           <details>
-            <summary>Can you fully customize the itinerary?</summary>
-            <p>Absolutely — that's our specialty. Tell us your interests (food, history, nature, anime, shopping…) and we'll build a plan around you.</p>
+            <summary data-i18n="faq2.q">Can you fully customize the itinerary?</summary>
+            <p data-i18n="faq2.a">Absolutely — that's our specialty. Tell us your interests (food, history, nature, anime, shopping…) and we'll build a plan around you.</p>
           </details>
           <details>
-            <summary>Do your guides speak English?</summary>
-            <p>Yes. All GoLux guides are fluent English speakers and licensed locals. We can also arrange other languages on request.</p>
+            <summary data-i18n="faq3.q">Do your guides speak English?</summary>
+            <p data-i18n="faq3.a">Yes. All GoLux guides are fluent English speakers and licensed locals. We can also arrange other languages on request.</p>
           </details>
           <details>
-            <summary>What's your cancellation policy?</summary>
-            <p>Free cancellation up to 7 days before your tour. After that, partial fees may apply — we'll always be transparent up front.</p>
+            <summary data-i18n="faq4.q">What's your cancellation policy?</summary>
+            <p data-i18n="faq4.a">Free cancellation up to 7 days before your tour. After that, partial fees may apply — we'll always be transparent up front.</p>
           </details>
           <details>
-            <summary>How far in advance should I book?</summary>
-            <p>We recommend 2–4 weeks ahead, especially during cherry blossom and autumn seasons. Last-minute requests are welcome — just ask.</p>
+            <summary data-i18n="faq5.q">How far in advance should I book?</summary>
+            <p data-i18n="faq5.a">We recommend 2–4 weeks ahead, especially during cherry blossom and autumn seasons. Last-minute requests are welcome — just ask.</p>
           </details>
         </div>
       </div>
@@ -262,48 +269,48 @@
     <section class="section cta-section" id="contact">
       <div class="container container-narrow">
         <header class="section-head">
-          <p class="eyebrow">START YOUR JOURNEY</p>
-          <h2>Plan your custom Japan trip</h2>
-          <p class="section-sub light">Tell us a little about your trip and we'll reply within 24 hours with ideas and a quote. No obligation.</p>
+          <p class="eyebrow" data-i18n="contact.eyebrow">START YOUR JOURNEY</p>
+          <h2 data-i18n="contact.h2">Plan your custom Japan trip</h2>
+          <p class="section-sub light" data-i18n="contact.sub">Tell us a little about your trip and we'll reply within 24 hours with ideas and a quote. No obligation.</p>
         </header>
 
         <form class="lead-form" id="leadForm" action="https://formspree.io/f/your-form-id" method="POST" novalidate>
           <div class="form-row">
             <label>
-              <span>Name *</span>
+              <span data-i18n="form.name">Name *</span>
               <input type="text" name="name" required autocomplete="name" />
             </label>
             <label>
-              <span>Email *</span>
+              <span data-i18n="form.email">Email *</span>
               <input type="email" name="email" required autocomplete="email" />
             </label>
           </div>
           <div class="form-row">
             <label>
-              <span>Travel dates</span>
-              <input type="text" name="dates" placeholder="e.g. early April 2026" />
+              <span data-i18n="form.dates">Travel dates</span>
+              <input type="text" name="dates" data-i18n-attr="placeholder" data-i18n="form.dates_ph" placeholder="e.g. early April 2026" />
             </label>
             <label>
-              <span>Group size</span>
+              <span data-i18n="form.group">Group size</span>
               <input type="number" name="group_size" min="1" placeholder="2" />
             </label>
           </div>
           <label>
-            <span>Which tour or experience interests you?</span>
+            <span data-i18n="form.interest">Which tour or experience interests you?</span>
             <select name="interest">
-              <option value="">No preference / not sure yet</option>
-              <option>Tokyo Highlights &amp; Hidden Gems</option>
-              <option>Kyoto &amp; Nara Cultural Journey</option>
-              <option>Mt. Fuji &amp; Hakone Escape</option>
-              <option>Fully custom / multi-city</option>
+              <option value="" data-i18n="form.opt0">No preference / not sure yet</option>
+              <option data-i18n="form.opt1">Tokyo Highlights &amp; Hidden Gems</option>
+              <option data-i18n="form.opt2">Kyoto &amp; Nara Cultural Journey</option>
+              <option data-i18n="form.opt3">Mt. Fuji &amp; Hakone Escape</option>
+              <option data-i18n="form.opt4">Fully custom / multi-city</option>
             </select>
           </label>
           <label>
-            <span>Tell us about your dream trip</span>
-            <textarea name="message" rows="4" placeholder="Interests, must-sees, dietary needs, anything goes…"></textarea>
+            <span data-i18n="form.message">Tell us about your dream trip</span>
+            <textarea name="message" rows="4" data-i18n-attr="placeholder" data-i18n="form.message_ph" placeholder="Interests, must-sees, dietary needs, anything goes…"></textarea>
           </label>
-          <button type="submit" class="btn btn-primary btn-lg btn-block">Send my request</button>
-          <p class="form-note" id="formNote">We'll reply within 24 hours. Prefer email? Write us at <a href="mailto:japan@goluxjapan.com">japan@goluxjapan.com</a>.</p>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="form.submit">Send my request</button>
+          <p class="form-note" id="formNote"><span data-i18n="form.note">We'll reply within 24 hours. Prefer email? Write us at</span> <a href="mailto:japan@goluxjapan.com">japan@goluxjapan.com</a>.</p>
         </form>
       </div>
     </section>
@@ -315,28 +322,29 @@
       <div class="footer-brand">
         <span class="brand-mark">GO<span class="brand-accent">LUX</span></span>
         <span class="brand-sub">JAPAN</span>
-        <p>Private luxury tours &amp; expert local guides across Japan.</p>
+        <p data-i18n="footer.tagline">Private luxury tours &amp; expert local guides across Japan.</p>
       </div>
       <div class="footer-links">
-        <a href="#tours">Tours</a>
-        <a href="#why">Why GoLux</a>
-        <a href="#how">How it works</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
+        <a href="#tours" data-i18n="nav.tours">Tours</a>
+        <a href="#why" data-i18n="nav.why">Why GoLux</a>
+        <a href="#how" data-i18n="nav.how">How it works</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
       </div>
       <div class="footer-contact">
-        <p>Get in touch</p>
+        <p data-i18n="footer.contact_label">Get in touch</p>
         <a href="mailto:japan@goluxjapan.com">japan@goluxjapan.com</a>
       </div>
     </div>
     <div class="container footer-bottom">
-      <span>© <span id="year"></span> GoLux Japan. All rights reserved.</span>
+      <span>© <span id="year"></span> GoLux Japan. <span data-i18n="footer.rights">All rights reserved.</span></span>
     </div>
   </footer>
 
   <!-- Sticky mobile CTA -->
-  <a href="#contact" class="sticky-cta">Plan my trip</a>
+  <a href="#contact" class="sticky-cta" data-i18n="nav.cta">Plan my trip</a>
 
+  <script src="assets/js/i18n.js" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>

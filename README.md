@@ -8,13 +8,36 @@ It's a single static page — no build step, no dependencies — so it can be
 hosted anywhere (GitHub Pages, Netlify, Vercel, Cloudflare Pages, or any web
 host) in minutes.
 
+Design and trust-signal structure are modeled on
+[GuideMe Japan](https://www.guidemejapan.com/ja/) (cities / guides / rating /
+travelers stat bar, premium styling, clear CTAs), adapted to GoLux.
+
 ## Structure
 
 ```
 index.html            # The landing page (all content/sections)
 assets/css/styles.css # Styles (premium dark + gold theme, fully responsive)
+assets/js/i18n.js      # Bilingual EN/JA dictionary + language switcher
 assets/js/main.js      # Mobile nav, footer year, lead-form handling
 ```
+
+## Languages (EN / 日本語)
+
+The page is bilingual. English is the default (inbound travelers); a switch in
+the header toggles to Japanese. No build step — translation happens client-side:
+
+- English text lives inline in `index.html`.
+- Japanese translations live in `assets/js/i18n.js` (edit them there).
+- The choice is remembered (localStorage) and can be forced with `?lang=ja`
+  or `?lang=en` in the URL.
+
+To add or change Japanese copy, edit the `I18N.ja` object in `assets/js/i18n.js`
+— keys match the `data-i18n="…"` attributes in the HTML.
+
+> **Note on stats & reviews:** the numbers in the stats bar (5 cities, 50+
+> guides, 4.9★, 1,200+ travelers) and the guest reviews are **placeholders** —
+> replace them with GoLux's real figures before going live. Do not claim
+> third-party awards GoLux hasn't actually received.
 
 ## Page sections (designed for conversion)
 
