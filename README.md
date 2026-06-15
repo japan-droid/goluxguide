@@ -73,6 +73,14 @@ python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
 
+## Publish (GitHub Pages)
+
+A workflow at `.github/workflows/deploy-pages.yml` auto-deploys the site on
+every push to `main`. **One-time setup:** in the repository, go to
+**Settings → Pages → Build and deployment → Source** and choose
+**"GitHub Actions"**. After the next push to `main`, the site is live at
+`https://<owner>.github.io/<repo>/` (a custom domain can be set there too).
+
 ## Connect the inquiry form (important)
 
 Out of the box, the form **falls back to opening the visitor's email client**
