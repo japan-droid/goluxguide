@@ -1,0 +1,7 @@
+# Generated preview artifacts (self-contained builds of index.html for inline viewing)
+preview.html
+preview-ja.html
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
